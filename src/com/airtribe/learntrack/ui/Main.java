@@ -40,7 +40,7 @@ public class Main {
                         System.out.println("Thank you for using LearnTrack.");
                         return;
                     default:
-                        System.out.println("Invalid menu option.");
+                        System.out.println("Invalid menu option.Please choose a valid option.");
                 }
             } catch (InvalidInputException | EntityNotFoundException e) {
                 System.out.println(e.getMessage());
